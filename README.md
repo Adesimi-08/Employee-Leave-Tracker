@@ -11,6 +11,9 @@ The workbook evaluates employee leave requests against predefined conditions to 
 
 ![Employee-Leave-Tracker](./Screenshot%20%2827%29.png).
 
+## Access the Project
+Download the Employee Leave Tracker Excel Workbook
+
 ## Project Objective
 
 To develop an Excel-based leave management tool that automates eligibility assessment, organises employee leave records, and presents leave information in an easy-to-understand format for HR monitoring and administrative decisions.
