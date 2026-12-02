@@ -7,9 +7,9 @@ An Excel-based Employee Leave Tracker designed to simplify leave management thro
 The workbook evaluates employee leave requests against predefined conditions to determine whether an employee is eligible for leave approval or denial. It also provides a leave summary and an automated dashboard with a simple chart for quick visualisation of leave information.
 
 Preview 
-![Employee-Leave-Tracker](./Screenshot%2028.png).
+![Employee-Leave-Tracker](./Screenshot%20%28.png).
 
-![Employee-Leave-Tracker](./Screenshot%2027.png).
+![Employee-Leave-Tracker](./Screenshot%20%27.png).
 
 Project Objective
 
