@@ -13,6 +13,7 @@ The workbook evaluates employee leave requests against predefined conditions to 
 
 ## Access the Project
 Download the Employee Leave Tracker Excel Workbook
+[Download Employee Leave Tracker Excel Workbook](https://github.com/Adesimi-08/Employee-Leave-Tracker/blob/main/Employee_Leave_Tracker.xlsx)
 
 ## Project Objective
 
