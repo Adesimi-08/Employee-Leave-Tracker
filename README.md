@@ -9,7 +9,7 @@ The workbook evaluates employee leave requests against predefined conditions to 
 Preview 
 ![Employee-Leave-Tracker](./Screenshot%20%2828%29.png).
 
-![Employee-Leave-Tracker](./Screenshot%20%2727%29.png).
+![Employee-Leave-Tracker](./Screenshot%20%2827%29.png).
 
 Project Objective
 
